@@ -250,7 +250,7 @@
 
       <div class="header-actions">
         <a href="https://www.kentech.ac.kr/" class="header-util" target="_blank" rel="noopener noreferrer">KENTECH ${icon.external}</a>
-        <button type="button" class="btn btn-accent btn-sm header-cta" data-open-apply>동계인턴 지원</button>
+        <button type="button" class="btn btn-accent btn-sm header-cta" data-open-apply hidden>동계인턴 지원</button>
         <button type="button" class="menu-toggle" id="menuToggle" aria-label="전체 메뉴 열기" aria-controls="mobileMenu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -404,7 +404,7 @@
     <div class="mm-body">${groups}
     </div>
     <div class="mm-foot">
-      <button type="button" class="btn btn-accent" data-open-apply>동계인턴 지원하기 ${icon.arrow}</button>
+      <button type="button" class="btn btn-accent" data-open-apply hidden>동계인턴 지원하기 ${icon.arrow}</button>
     </div>
   </div>
 
