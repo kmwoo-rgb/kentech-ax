@@ -53,7 +53,6 @@
       label: '입학안내',
       en: 'ADMISSIONS',
       children: [
-        { label: 'AX 융합전공 소개', href: '#ax-concentration' },
         { label: '모집요강', href: '#admission-guide' },
         { label: '입학설명회', href: '#admission-info' },
         { label: '장학제도', href: '#scholarship' },
@@ -150,7 +149,7 @@
   const READY = [
     'greeting', 'vision', 'history', 'organization', 'intro-map',
     'degree', 'tracks', 'curriculum',
-    'ax-concentration', 'admission-guide', 'scholarship',
+    'admission-guide', 'scholarship',
     'faculty',
     'research-areas', 'industry',
     'notice',
