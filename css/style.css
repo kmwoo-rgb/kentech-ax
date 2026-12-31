@@ -475,6 +475,34 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 .fac-card dd { color: var(--text); }
 .fac-card dd a:hover { color: var(--accent); }
 
+/* 입학안내 (AX 융합전공 소개 · 모집요강 · 장학제도) */
+.page-banner { margin-bottom: 64px; }
+.page-banner img { width: 100%; height: auto; border-radius: var(--radius); }
+.h2-en { margin-left: 6px; font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: 0; color: var(--muted); }
+.content h3.sub { margin: 40px 0 14px; }
+.content h2 + h3.sub { margin-top: 0; }
+.text-link { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.text-link:hover { color: var(--accent-strong); }
+.note-list { margin-top: 14px; color: var(--muted); font-size: 0.9375rem; }
+.note-list li { position: relative; padding-left: 20px; }
+.note-list li::before { content: '※'; position: absolute; left: 0; }
+.note-list li + li { margin-top: 4px; }
+.dash-list { margin-top: 6px; }
+.content .dash-list li { padding-left: 14px; }
+.content .dash-list li::before { content: '–'; top: 0; width: auto; height: auto; background: none; }
+.field-list { margin-top: 20px; border-top: 2px solid var(--ink); }
+.field-list li { display: grid; grid-template-columns: 260px 1fr; gap: 24px; padding: 22px 20px; border-bottom: 1px solid var(--line); }
+.sched-table td { white-space: nowrap; }
+.apply-status:empty { display: none; }
+.apply-status { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; background: var(--line); color: var(--muted); }
+.apply-status.is-soon { background: var(--accent-soft); color: var(--accent); }
+.apply-status.is-open { background: var(--accent); color: #fff; }
+.fold { border-bottom: 1px solid var(--line); }
+.fold:first-of-type { border-top: 2px solid var(--ink); }
+.fold summary { padding: 18px 20px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.fold summary:hover { color: var(--accent); }
+.fold > ul { padding: 0 20px 24px; }
+
 /* Greeting */
 .greeting { display: grid; grid-template-columns: 320px 1fr; gap: 56px; align-items: start; margin-bottom: 72px; }
 .greeting-photo img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
@@ -675,6 +703,8 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
   .subnav-list a { padding: 16px 14px; }
   .subnav-list a::after { left: 14px; right: 14px; }
   .page-main { padding: 56px 0 88px; }
+  .page-banner { margin-bottom: 48px; }
+  .field-list li { grid-template-columns: 1fr; gap: 8px; padding: 20px 4px; }
   .info-table th { width: 96px; padding: 14px 12px; }
   .info-table td { padding: 14px 12px; }
   .sm-grid { grid-template-columns: 1fr; }
