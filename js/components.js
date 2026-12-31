@@ -46,7 +46,6 @@
         { label: '학위과정 안내', href: '#degree' },
         { label: '전공 및 트랙', href: '#tracks' },
         { label: '교과과정', href: '#curriculum' },
-        { label: '학사일정', href: '#calendar' },
       ],
     },
     {
@@ -54,7 +53,6 @@
       en: 'ADMISSIONS',
       children: [
         { label: '모집요강', href: '#admission-guide' },
-        { label: '입학설명회', href: '#admission-info' },
         { label: '장학제도', href: '#scholarship' },
         { label: '입학 FAQ', href: '#admission-faq' },
       ],
@@ -149,7 +147,7 @@
   const READY = [
     'greeting', 'vision', 'history', 'organization', 'intro-map',
     'degree', 'tracks', 'curriculum',
-    'admission-guide', 'scholarship',
+    'admission-guide', 'scholarship', 'admission-faq',
     'faculty',
     'research-areas', 'industry',
     'notice',
